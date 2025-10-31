@@ -1,0 +1,292 @@
+// 📥 IMPORTAÇÃO DO GOOGLE FONT (No topo do arquivo)
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
+
+// Variáveis de Cores
+$verde-escuro: #2e7d32;
+$verde-principal: #4caf50;
+$verde-hover: #388e3c;
+$cinza-texto: #333333;
+$fundo-claro: #f8f8f8; // Fundo da seção de cadastro
+
+// Reset Básico
+* {
+  margin: 0;
+  padding: 0;
+  // ESSENCIAL para evitar scroll: Inclui padding e border na largura/altura
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+  background-color: #ffffff;
+  // CORREÇÃO CONTRA SCROLL: Remove qualquer margem/padding herdada
+  overflow-x: hidden;
+}
+
+// Configuração de centralização de BLOCOS
+.container-header,
+.container-atividades,
+.formulario-voluntario {
+  width: 90%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+// 🌳 CABEÇALHO
+.cabecalho {
+  background-color: $verde-escuro;
+  padding: 15px 0;
+}
+
+.container-header {
+  text-align: left;
+  width: 90%; // Ocupa 90% da largura do pai
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left; // Essencial para o alinhamento do logo e menu
+  // Para garantir que o container envolve os inline-blocks:
+  &:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 24px;
+  margin: 0;
+  padding: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.menu-nav {
+  display: inline-block;
+  vertical-align: middle;
+  // Margem ajustada para alinhar mais à direita
+  margin-left: 68%;
+  margin-top: 5px;
+}
+
+.item-menu {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0 15px;
+  font-size: 16px;
+  display: inline-block;
+}
+
+// 🏞️ SEÇÃO DE DESTAQUE (HERO)
+.hero {
+  background-image: url("../assets/verde.png");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 150px 0;
+  color: #ffffff;
+}
+
+.container-hero {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 20px 40px;
+  display: inline-block;
+}
+
+.hero h2 {
+  font-size: 40px;
+  font-weight: 700; // Garante o peso da fonte (se for a Montserrat)
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn-hero {
+  background-color: $verde-principal;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn-hero:hover {
+  background-color: $verde-hover;
+}
+
+// 💚 SEÇÃO DE ATIVIDADES (COLUNAS)
+.atividades {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.container-atividades {
+  width: 90%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  font-size: 0; // CORREÇÃO CRÍTICA PARA INLINE-BLOCK GAP
+}
+
+.card {
+  // Largura ainda mais reduzida para total segurança: 22.5% * 4 = 90%
+  width: 22.5%;
+  margin: 10px 1.25%; // 8 margens laterais de 1.25% = 10% de espaço. Total: 100%
+  padding: 20px;
+  background-color: #ffffff;
+
+  display: inline-block;
+  vertical-align: top;
+
+  font-size: 16px; // Redefine o tamanho da fonte
+
+  text-align: center;
+  border: 1px solid #eeeeee;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.card-imagem {
+  height: 150px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.card-imagem img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+}
+
+.card-titulo {
+  color: $cinza-texto;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.card-texto {
+  color: $cinza-texto;
+  font-size: 14px;
+  height: 40px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.btn-card {
+  background-color: $verde-principal;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 15px;
+  font-size: 14px;
+  border: none;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn-card:hover {
+  background-color: $verde-hover;
+}
+
+// 📝 SEÇÃO DE CADASTRO
+.cadastro {
+  background-color: $fundo-claro;
+  padding: 60px 0 80px 0;
+  text-align: center;
+}
+
+.titulo-cadastro {
+  color: $cinza-texto;
+  margin-bottom: 10px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.texto-cadastro {
+  color: $cinza-texto;
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+.formulario-voluntario {
+  width: 90%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+  padding: 20px;
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  color: $cinza-texto;
+  margin-bottom: 5px;
+}
+
+.input-padrao {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 16px;
+  display: block;
+}
+
+.input-padrao:focus {
+  outline: none;
+  border-color: $verde-principal;
+}
+
+.select-atividade {
+  border: 1px solid #cccccc;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.btn-cadastrar {
+  background-color: $verde-principal;
+  color: #ffffff;
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  margin-top: 30px;
+  transition: background-color 0.3s;
+}
+
+.btn-cadastrar:hover {
+  background-color: $verde-hover;
+}
+
+// 📜 RODAPÉ
+.rodape {
+  background-color: $verde-escuro;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+}

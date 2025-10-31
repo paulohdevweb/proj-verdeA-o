@@ -1,0 +1,275 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+.container-header,
+.container-atividades,
+.formulario-voluntario {
+  width: 90%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.cabecalho {
+  background-color: #2e7d32;
+  padding: 15px 0;
+}
+
+.container-header {
+  text-align: left;
+  width: 90%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.container-header:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 24px;
+  margin: 0;
+  padding: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.menu-nav {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 68%;
+  margin-top: 5px;
+}
+
+.item-menu {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0 15px;
+  font-size: 16px;
+  display: inline-block;
+}
+
+.hero {
+  background-image: url("../assets/verde.png");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 150px 0;
+  color: #ffffff;
+}
+
+.container-hero {
+  background-color: rgba(0, 0, 0, 0.4);
+  padding: 20px 40px;
+  display: inline-block;
+}
+
+.hero h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.btn-hero {
+  background-color: #4caf50;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 5px;
+  -webkit-transition: background-color 0.3s;
+  transition: background-color 0.3s;
+}
+
+.btn-hero:hover {
+  background-color: #388e3c;
+}
+
+.atividades {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.container-atividades {
+  width: 90%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  font-size: 0;
+}
+
+.card {
+  width: 22.5%;
+  margin: 10px 1.25%;
+  padding: 20px;
+  background-color: #ffffff;
+  display: inline-block;
+  vertical-align: top;
+  font-size: 16px;
+  text-align: center;
+  border: 1px solid #eeeeee;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+.card-imagem {
+  height: 150px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.card-imagem img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+}
+
+.card-titulo {
+  color: #333333;
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.card-texto {
+  color: #333333;
+  font-size: 14px;
+  height: 40px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.btn-card {
+  background-color: #4caf50;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 15px;
+  font-size: 14px;
+  border: none;
+  display: inline-block;
+  cursor: pointer;
+  border-radius: 5px;
+  -webkit-transition: background-color 0.3s;
+  transition: background-color 0.3s;
+}
+
+.btn-card:hover {
+  background-color: #388e3c;
+}
+
+.cadastro {
+  background-color: #f8f8f8;
+  padding: 60px 0 80px 0;
+  text-align: center;
+}
+
+.titulo-cadastro {
+  color: #333333;
+  margin-bottom: 10px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.texto-cadastro {
+  color: #333333;
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+.formulario-voluntario {
+  width: 90%;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+  padding: 20px;
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  color: #333333;
+  margin-bottom: 5px;
+}
+
+.input-padrao {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 16px;
+  display: block;
+}
+
+.input-padrao:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+.select-atividade {
+  border: 1px solid #cccccc;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+.btn-cadastrar {
+  background-color: #4caf50;
+  color: #ffffff;
+  padding: 12px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  margin-top: 30px;
+  -webkit-transition: background-color 0.3s;
+  transition: background-color 0.3s;
+}
+
+.btn-cadastrar:hover {
+  background-color: #388e3c;
+}
+
+.rodape {
+  background-color: #2e7d32;
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+}
+/*# sourceMappingURL=styles.css.map */

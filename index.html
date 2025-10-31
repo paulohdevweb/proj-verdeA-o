@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verde Ação</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="container-header">
+        <h1 class="logo">Verde Ação</h1>
+        <nav class="menu-nav">
+          <a href="#" class="item-menu">Atividades</a>
+          <a href="#" class="item-menu">Cadastre-se</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container-hero">
+        <h2>Verde Ação</h2>
+        <p>
+          Ser voluntário na Verde Ação é plantar esperança e colher
+          transformação.<br />Juntos, cuidamos do planeta e inspiramos mudanças
+          reais!
+        </p>
+        <a href="#" class="btn-hero">Quero ser voluntário</a>
+      </div>
+    </section>
+
+    <section class="atividades">
+      <div class="container-atividades">
+        <div class="card">
+          <div class="card-imagem">
+            <img src="assets/girassol.jpg" alt="Plantio de mudas" />
+          </div>
+          <h3 class="card-titulo">Plantio de mudas</h3>
+          <p class="card-texto">
+            Cada muda plantada ajuda a equilibrar o clima e criar novos
+            habitats.
+          </p>
+          <a href="#" class="btn-card">Ver mais</a>
+        </div>
+        <div class="card">
+          <div class="card-imagem">
+            <img src="assets/pessoas.jpg" alt="Educação Ambiental" />
+          </div>
+          <h3 class="card-titulo">Educação Ambiental</h3>
+          <p class="card-texto">
+            Promovemos o respeito e as boas práticas de conservação.
+          </p>
+          <a href="#" class="btn-card">Ver mais</a>
+        </div>
+        <div class="card">
+          <div class="card-imagem">
+            <img src="assets/força.png" alt="Cuidados" />
+          </div>
+          <h3 class="card-titulo">Cuidados</h3>
+          <p class="card-texto">
+            Ajudamos no crescimento e na preservação de ecossistemas.
+          </p>
+          <a href="#" class="btn-card">Ver mais</a>
+        </div>
+        <div class="card">
+          <div class="card-imagem">
+            <img src="assets/floresta.jpg" alt="Mapeamento" />
+          </div>
+          <h3 class="card-titulo">Mapeamento</h3>
+          <p class="card-texto">
+            Identificamos áreas que precisam de intervenção e mapeamento.
+          </p>
+          <a href="#" class="btn-card">Ver mais</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cadastro">
+      <h2 class="titulo-cadastro">Cadastre-se como voluntário</h2>
+      <p class="texto-cadastro">
+        Faça parte de ações que transformam o mundo. Com pequenas atitudes,<br />
+        você pode gerar grandes impactos na natureza e na comunidade
+      </p>
+
+      <form action="#" method="POST" class="formulario-voluntario">
+        <div class="campo">
+          <label for="nome">Nome:</label>
+          <input
+            type="text"
+            id="nome"
+            name="nome"
+            placeholder="Nome"
+            class="input-padrao"
+          />
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="E-mail"
+            class="input-padrao"
+          />
+        </div>
+
+        <div class="campo">
+          <label for="cidade">Cidade:</label>
+          <input
+            type="text"
+            id="cidade"
+            name="cidade"
+            placeholder="Cidade"
+            class="input-padrao"
+          />
+        </div>
+
+        <div class="campo">
+          <label for="atividade">Atividade:</label>
+          <select
+            id="atividade"
+            name="atividade"
+            class="input-padrao select-atividade"
+          >
+            <option value="">Selecione atividade</option>
+            <option value="plantio">Plantio de mudas</option>
+            <option value="educacao">Educação Ambiental</option>
+            <option value="cuidados">Cuidados</option>
+            <option value="mapeamento">Mapeamento</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-cadastrar">Cadastrar</button>
+      </form>
+    </section>
+
+    <footer class="rodape">
+      <p>© todos os direitos reservados</p>
+    </footer>
+  </body>
+</html>
